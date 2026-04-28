@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus Bolões | Copa 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="drawer-backdrop" data-close-menu></div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <strong>Menu</strong>
+      <button class="icon-btn" data-close-menu aria-label="Fechar menu">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <a href="#inicio" data-nav-link>Início</a>
+    <a href="#bolao-dia" data-nav-link>Bolão do Dia</a>
+    <a href="#meus-boloes" data-nav-link>Meus Bolões</a>
+    <a href="#ranking" data-nav-link>Ranking</a>
+    <a href="#perfil" data-nav-link>Perfil</a>
+  </aside>
+
+  <main class="app">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" aria-label="Abrir menu">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+      </button>
+
+      <div class="logo">
+        <span class="small">Bolão do</span>
+        <div class="big">Milhão</div>
+        <span class="sub">Copa 2026</span>
+      </div>
+
+      <button class="icon-btn" aria-label="Notificações">
+        <span class="notify-dot"></span>
+        <svg class="icon" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      </button>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="stadium"></div>
+      <div class="hero-content">
+        <span class="eyebrow">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10l4-3Z"/></svg>
+          Área do participante
+        </span>
+        <h1>Meus <span>Bolões</span></h1>
+        <p>Acompanhe suas participações, envie seus palpites e entre nos próximos desafios da Copa.</p>
+      </div>
+      <div class="trophy" aria-hidden="true">
+        <svg class="trophy-svg" viewBox="0 0 160 220"><path d="M50 20h60v28c0 35-14 57-30 67-16-10-30-32-30-67V20Z" fill="currentColor"/><path d="M51 35H22c0 31 12 50 36 55"/><path d="M109 35h29c0 31-12 50-36 55"/><path d="M80 115v46"/><path d="M54 169h52l10 28H44l10-28Z" fill="currentColor"/><path d="M38 199h84"/></svg>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><div class="stat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4V8Z"/><path d="M13 6v4"/><path d="M13 14v4"/></svg></div><div><span class="stat-label">Bolões ativos</span><span class="stat-number">3</span><span class="stat-desc">Em andamento</span></div></article>
+      <article class="stat-card"><div class="stat-icon warning"><svg class="icon" viewBox="0 0 24 24"><path d="M9 5h6"/><path d="M9 3h6v4H9z"/><path d="M6 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1"/><path d="M8 12h8"/><path d="M8 16h6"/></svg></div><div><span class="stat-label">Palpites pendentes</span><span class="stat-number warning-text">8</span><span class="stat-desc">Para enviar</span></div></article>
+      <article class="stat-card"><div class="stat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16V9"/><path d="M12 16V5"/><path d="M17 16v-3"/></svg></div><div><span class="stat-label">Sua melhor posição</span><span class="stat-number">#124</span><span class="stat-desc">No ranking geral</span></div></article>
+    </section>
+
+    <section class="page-section active" data-page="meus-boloes" id="meus-boloes">
+      <div class="section-head"><h2 class="section-title">Meus bolões ativos</h2><a class="see-all" href="#">Ver todos ›</a></div>
+      <div class="panel"><div class="pool-list">
+        <article class="pool-card">
+          <div class="pool-badge"><strong><svg class="icon" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v4a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a3 3 0 0 0 3 5"/><path d="M17 6h3a3 3 0 0 1-3 5"/></svg></strong><span>Copa 2026</span></div>
+          <div class="pool-main"><h3>Bolão da Copa 2026</h3><div class="meta"><span>Cota #001234</span><span class="status active">Ativo</span></div><div class="progress-row"><div class="progress-top"><span>Palpites enviados</span><span><b>18</b> / 64</span></div><div class="progress-bar"><div class="progress-fill" style="--value:28%"></div></div></div><div class="actions"><button class="btn btn-primary">Fazer palpites ›</button><button class="btn btn-ghost">Ver ranking</button></div></div>
+          <aside class="rank-box"><span>Sua posição</span><strong>#428</strong><span>Pontos</span><strong>32 pts</strong></aside>
+        </article>
+
+        <article class="pool-card">
+          <div class="pool-badge"><strong><svg class="icon" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></svg></strong><span>Bolão do dia</span></div>
+          <div class="pool-main"><h3>Bolão do Dia</h3><div class="meta"><span>Cota #009876</span><span class="status waiting">Aguardando início</span></div><div class="progress-row"><div class="progress-top"><span>Jogos do dia</span><span>3 jogos</span></div><div class="progress-top"><span>Início em</span><span class="timer" data-countdown>02:14:32</span></div></div><button class="btn btn-ghost full">Ver detalhes</button></div>
+          <aside class="rank-box"><span>Sua posição</span><strong>—</strong><span>Pontos</span><strong>—</strong></aside>
+        </article>
+      </div></div>
+    </section>
+
+    <section class="page-section" data-page="bolao-dia" id="bolao-dia">
+      <div class="section-head"><h2 class="section-title">Bolão do Dia</h2><a class="see-all" href="#">Histórico ›</a></div>
+      <div class="panel empty-state"><h3>3 jogos disponíveis hoje</h3><p>Participe antes do encerramento e dispute posições no ranking diário.</p><button class="btn btn-primary">Entrar no bolão</button></div>
+    </section>
+
+    <section class="page-section" data-page="ranking" id="ranking">
+      <div class="section-head"><h2 class="section-title">Ranking geral</h2></div>
+      <div class="panel ranking-list"><div><b>#1</b><span>Marcos A.</span><strong>98 pts</strong></div><div><b>#2</b><span>Camila R.</span><strong>94 pts</strong></div><div class="you"><b>#124</b><span>Você</span><strong>32 pts</strong></div></div>
+    </section>
+
+    <section class="page-section" data-page="perfil" id="perfil">
+      <div class="section-head"><h2 class="section-title">Perfil</h2></div>
+      <div class="panel empty-state"><h3>Felipe</h3><p>Gerencie seus dados, notificações e participações.</p><button class="btn btn-ghost">Editar perfil</button></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2 class="section-title">Próximos bolões disponíveis</h2><a class="see-all" href="#">Ver todos ›</a></div>
+      <div class="panel"><div class="offers">
+        <article class="offer-card featured"><div class="ribbon">Mais popular</div><div class="offer-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></svg></div><h3>Bolão do Dia<br>Jogos de Hoje</h3><p>3 jogos disponíveis</p><p>Fecha em <strong class="timer" data-countdown>02:14:32</strong></p><div class="price">R$ 20,00</div><button class="btn btn-primary">Entrar</button></article>
+        <article class="offer-card"><div class="offer-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v4a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a3 3 0 0 0 3 5"/><path d="M17 6h3a3 3 0 0 1-3 5"/></svg></div><h3>Bolão da Copa<br>Cota extra</h3><p>Mais uma chance no ranking geral</p><div class="price">R$ 49,90</div><button class="btn btn-primary">Comprar</button></article>
+        <article class="offer-card"><div class="offer-icon"><svg class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg></div><h3>Previsão Campeão da Copa</h3><p>Dê seu palpite no campeão</p><div class="price">R$ 19,90</div><button class="btn btn-primary">Participar</button></article>
+        <article class="offer-card"><div class="offer-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M3 17c0 1.7 1.3 3 3 3h12.5c1.4 0 2.5-1.1 2.5-2.5 0-.9-.5-1.7-1.3-2.2L15 12.5 12 5H8v7H5.5A2.5 2.5 0 0 0 3 14.5V17Z"/><path d="M8 12h4"/><path d="M11 15h10"/></svg></div><h3>Previsão Artilheiro da Copa</h3><p>Dê seu palpite no artilheiro</p><div class="price">R$ 19,90</div><button class="btn btn-primary">Participar</button></article>
+      </div></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a class="nav-item" href="#inicio" data-nav-link data-page-target="inicio"><span><svg class="icon" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span><span>Início</span></a>
+    <a class="nav-item" href="#bolao-dia" data-nav-link data-page-target="bolao-dia"><span><svg class="icon" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/></svg></span><span>Bolão do Dia</span></a>
+    <a class="nav-item active" href="#meus-boloes" data-nav-link data-page-target="meus-boloes"><span><svg class="icon" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v4a5 5 0 0 1-10 0V4Z"/></svg></span><span>Meus Bolões</span></a>
+    <a class="nav-item" href="#ranking" data-nav-link data-page-target="ranking"><span><svg class="icon" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16V9"/><path d="M12 16V5"/><path d="M17 16v-3"/></svg></span><span>Ranking</span></a>
+    <a class="nav-item" href="#perfil" data-nav-link data-page-target="perfil"><span><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span>Perfil</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
